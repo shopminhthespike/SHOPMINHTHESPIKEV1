@@ -499,7 +499,7 @@ async function submitAuth(){
   console.log("AUTH ERROR:", e.code, e.message);
   msg((e.code || "ERROR") + " - " + e.message);
  }
-
+}
 async function logout(){
  await auth.signOut();
  msg("Đã đăng xuất.");
