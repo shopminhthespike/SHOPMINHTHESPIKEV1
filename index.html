@@ -496,9 +496,9 @@ async function submitAuth(){
   }
 
  }catch(e){
-  msg(e.message);
+  console.log("AUTH ERROR:", e.code, e.message);
+  msg((e.code || "ERROR") + " - " + e.message);
  }
-}
 
 async function logout(){
  await auth.signOut();
